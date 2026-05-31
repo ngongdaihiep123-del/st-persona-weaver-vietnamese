@@ -160,6 +160,25 @@
 }
 .pw-load-btn:hover { opacity: 1; background: rgba(128,128,128,0.2); }
 
+/* NPC Named Template Dropdown */
+.pw-npc-template-dropdown {
+    background-color: var(--pw-paper-bg);
+    border: 1px solid var(--pw-border);
+    color: var(--pw-text-main);
+    border-radius: 6px;
+    padding: 4px 6px;
+    font-family: inherit;
+    font-size: 0.82em;
+    outline: none;
+    box-sizing: border-box;
+    cursor: pointer;
+    max-width: 130px;
+    flex-shrink: 0;
+    transition: border-color 0.2s;
+}
+.pw-npc-template-dropdown:hover,
+.pw-npc-template-dropdown:focus { border-color: var(--pw-text-main); }
+
 /* Inputs */
 .pw-input, .pw-textarea, .pw-select {
     background-color: var(--pw-paper-bg); border: 1px solid var(--pw-border);
@@ -182,8 +201,17 @@
     cursor: pointer; font-weight: bold; width: auto; transition: all 0.2s; font-size: 0.95em;
     white-space: nowrap;
 }
-.pw-btn:hover { background: rgba(128,128,128,0.25); filter: brightness(1.1); }
-.pw-btn.gen { background: var(--pw-text-main); color: var(--smart-theme-bg, #000); border: none; width: 100%; margin-top: 5px; }
+.pw-btn.gen {
+    background: #4a9e3f;
+    color: #fff;
+    border: 2px solid #83c168;
+    width: 100%;
+    margin-top: 5px;
+}
+.pw-btn.gen:hover {
+    background: #5cb85c;
+    filter: brightness(1.1);
+}
 .pw-btn.save { border-color: var(--pw-text-main); color: var(--pw-text-main); }
 .pw-btn.danger { border-color: var(--pw-danger); color: var(--pw-danger); background: transparent; }
 .pw-btn.danger:hover { background: rgba(255, 107, 107, 0.1); }
